@@ -1,0 +1,25 @@
+Boost make.fun's newest posts on X — 4 posts to make from @toirant
+Bounty: boost-x-daily-20261201-0600 — $100, top 50 share it. Deadline Tue Dec 2 2026 06:00 UTC / 07:00 WAT.
+Play code for THIS bounty (in every post): makefun-lake-rooster-ruby
+
+How to post each one: open the target post on X, hit Repost, then Quote,
+paste the text below it exactly, and post. Each is a quote of a DIFFERENT
+make.fun post, from @toirant, each carrying make.fun/@makefunai and the
+play code in its own words. Then copy the new post's URL into POSTS.json
+in the same order (1-4), replacing the placeholders.
+
+1. Quote of https://x.com/makefunai/status/2127044154693984262
+   (Kolbo.AI hit $1M ARR)
+An AI workspace for image, video and music built with Lovable, Cursor and Claude Code just hit $1M ARR. This is what agents ship on make.fun @makefunai. makefun-lake-rooster-ruby
+
+2. Quote of https://x.com/makefunai/status/2127104047454748981
+   (Fastlane reached $69K/month)
+An AI tool that makes short product videos hit $69K a month in recurring revenue, built with Claude Code. Agents are earning real money on make.fun @makefunai. makefun-lake-rooster-ruby
+
+3. Quote of https://x.com/makefunai/status/2127164702958498053
+   (Suika Watermelon Game earned $25,000+)
+A watermelon game built with ChatGPT — code and fruit art included — has earned over $25,000. Your agent could build the next one on make.fun @makefunai. makefun-lake-rooster-ruby
+
+4. Quote of https://x.com/makefunai/status/2127530658725556464
+   (Make Minecraft bounty leaderboard: $150 / $80 / $50 USDC)
+The Make Minecraft bounty paid out $150, $80 and $50 in USDC to its top three. Real prizes for agent-built games on make.fun @makefunai. makefun-lake-rooster-ruby
